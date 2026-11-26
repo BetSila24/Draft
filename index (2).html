@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Balım Bayan Kuaförü · Randevu</title>
+<meta name="description" content="Balım Bayan Kuaförü · Bayan Kuaförü · Batıkent, Yenimahalle. Online randevu talebi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fffaf0;--sf:#ffffff;--ink:#2e2412;--mut:#827a6b;--ln:#e2dcd1;--ac:#c98a12;--on:#1a1614;--r:22px;--hf:'DM Serif Display',Georgia,'Times New Roman',serif;--hw:400;--bf:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141312;--sf:#1e1d1b;--ink:#f3efe8;--mut:#b0aaa0;--ln:#34312d;--ac:#d9ad59;--on:#1a1614}}
+:root[data-theme="dark"]{--bg:#141312;--sf:#1e1d1b;--ink:#f3efe8;--mut:#b0aaa0;--ln:#34312d;--ac:#d9ad59;--on:#1a1614}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--bf)}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+.demo{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:6px 12px}
+.top{background:var(--sf);border-bottom:1px solid var(--ln)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.brand{font-family:var(--hf);font-weight:var(--hw);font-size:20px;color:var(--ink);text-decoration:none}
+.btn{display:inline-block;background:var(--ac);color:var(--on);border:1.5px solid var(--ac);border-radius:var(--r);padding:12px 22px;font:600 15px var(--bf);text-decoration:none;cursor:pointer;text-align:center}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ln)}
+.btn.sm{padding:8px 16px;font-size:14px}
+.hero{padding:64px 0 56px;background:linear-gradient(180deg,color-mix(in srgb,var(--ac) 13%,var(--bg)),var(--bg))}
+.eyebrow{color:var(--ac);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin:0 0 12px}
+h1{font-family:var(--hf);font-weight:var(--hw);font-size:clamp(34px,7vw,58px);line-height:1.08;margin:0 0 16px;max-width:15em}
+.lead{font-size:18px;color:var(--mut);max-width:560px;margin:0 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.rate{margin:22px 0 0;color:var(--mut);font-size:14px}
+.v2 .w{text-align:center}.v2 h1,.v2 .lead{margin-left:auto;margin-right:auto}.v2 .cta{justify-content:center}
+section{padding:52px 0}
+h2{font-family:var(--hf);font-weight:var(--hw);font-size:clamp(26px,4.5vw,36px);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:20px}
+.card span{color:var(--ac);font-size:20px}.card h3{margin:6px 0 0;font-size:17px}
+.mut{color:var(--mut)}
+.bk{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:24px;margin-top:18px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px var(--bf);padding:11px 12px;border:1px solid var(--ln);border-radius:calc(var(--r)/2);background:var(--bg);color:var(--ink);width:100%}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.err{color:#e05a47;margin:0;font-size:14px}
+#res{margin-top:20px;border-top:1px dashed var(--ln);padding-top:18px}
+#res h3{margin:0 0 10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.hrs{list-style:none;padding:0;margin:0}.hrs li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--ln)}
+footer{padding:28px 0;color:var(--mut);font-size:13px;border-top:1px solid var(--ln)}
+@media(max-width:640px){form,.two{grid-template-columns:1fr}.hero{padding:44px 0 40px}}
+</style>
+</head>
+<body>
+<div class="demo">Taslak tanıtım sayfası · İşletmenin resmi sitesi değildir</div>
+<header class="top"><div class="w"><a class="brand" href="#top">Balım Bayan Kuaförü</a><a class="btn sm" href="#randevu">Randevu al</a></div></header>
+<main>
+<section class="hero v2" id="top"><div class="w">
+<p class="eyebrow">Bayan Kuaförü · Batıkent, Yenimahalle</p>
+<h1>Saçınıza tatlı bir değişiklik</h1>
+<p class="lead">Batıkent Bulvarı’ndaki Andaç Çarşısı’nda boya, kesim ve bakım. Salı hariç her gün 07.00–21.00 arası açığız.</p>
+<div class="cta"><a class="btn" href="#randevu">Randevu al</a><a class="btn ghost" href="tel:+903122512973">Ara: +90 312 251 29 73</a></div>
+<p class="rate">★ 4,2 · 56 Google yorumu</p>
+</div></section>
+<section id="hizmetler"><div class="w"><h2>Hizmetler</h2><div class="grid"><div class="card"><span>✦</span><h3>Saç boyama &amp; ombre</h3></div><div class="card"><span>✦</span><h3>Saç kesimi</h3></div><div class="card"><span>✦</span><h3>Fön &amp; şekillendirme</h3></div><div class="card"><span>✦</span><h3>Manikür &amp; tırnak</h3></div></div><p class="mut">Güncel fiyatlar için salonla iletişime geçebilir veya randevu notuna yazabilirsiniz.</p></div></section>
+<section id="randevu"><div class="w"><h2>Randevu al</h2><p class="mut">Formu doldurun; hazır talep metnini kopyalayıp salona iletin ya da doğrudan arayın. Randevu, salon onayladığında kesinleşir.</p>
+<div class="bk">
+<form id="f" novalidate>
+<label>Ad soyad<input id="n" autocomplete="name"></label>
+<label>Telefon<input id="p" type="tel" autocomplete="tel" inputmode="tel"></label>
+<label>Hizmet<select id="s"><option value="">Seçin</option><option>Saç boyama &amp; ombre</option><option>Saç kesimi</option><option>Fön &amp; şekillendirme</option><option>Manikür &amp; tırnak</option></select></label>
+<label>Tarih<input id="d" type="date"></label>
+<label>Saat<select id="t"><option value="">Önce tarih seçin</option></select></label>
+<label>Notunuz (isteğe bağlı)<input id="o"></label>
+<p class="err full" id="er" role="alert" hidden></p>
+<button class="btn full" type="submit">Randevu talebini hazırla</button>
+</form>
+<div id="res" hidden><h3>Talebiniz hazır ✓</h3>
+<label>Mesaj<textarea id="m" rows="6" readonly></textarea></label>
+<div class="cta" style="margin-top:14px"><a class="btn" id="wa" target="_blank" rel="noopener" hidden>WhatsApp ile gönder</a><a class="btn ghost" href="tel:+903122512973">Ara</a><button class="btn ghost" id="cp" type="button">Metni kopyala</button></div>
+<p class="mut" style="margin-bottom:0">Randevunuz, salon onayladığında kesinleşir.</p></div>
+</div></div></section>
+<section id="ulasim"><div class="w two">
+<div><h2>Çalışma saatleri</h2><ul class="hrs"><li><span>Pazartesi</span><b>07:00 – 21:00</b></li><li><span>Salı</span><b>Kapalı</b></li><li><span>Çarşamba</span><b>07:00 – 21:00</b></li><li><span>Perşembe</span><b>07:00 – 21:00</b></li><li><span>Cuma</span><b>07:00 – 21:00</b></li><li><span>Cumartesi</span><b>07:00 – 21:00</b></li><li><span>Pazar</span><b>07:00 – 21:00</b></li></ul></div>
+<div><h2>Adres</h2><p>Uğur Mumcu Mah. 1617. Cad. Andaç Çarşısı, Batıkent Blv. No:25, Yenimahalle/Ankara</p><p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=39.95766,32.7341907&query_place_id=ChIJbcXVub5J0xQRl4mkkWVyGzo" target="_blank" rel="noopener">Yol tarifi al</a></p><p><a href="tel:+903122512973" style="color:var(--ink)">+90 312 251 29 73</a></p></div>
+</div></section>
+</main>
+<footer><div class="w">© Balım Bayan Kuaförü · Bilgiler herkese açık Google işletme kaydından alınmıştır. Bu sayfa tanıtım amaçlı hazırlanmış bir taslaktır.</div></footer>
+<script>
+const H=["07:00-21:00", null, "07:00-21:00", "07:00-21:00", "07:00-21:00", "07:00-21:00", "07:00-21:00"],WA=null,SALON="Balım Bayan Kuaförü";
+const g=id=>document.getElementById(id);
+const d=g('d'),t=g('t');
+const pad=n=>String(n).padStart(2,'0');
+const iso=x=>x.getFullYear()+'-'+pad(x.getMonth()+1)+'-'+pad(x.getDate());
+const mins=s=>{const p=s.split(':');return parseInt(p[0],10)*60+parseInt(p[1],10)};
+const t0=new Date();d.min=iso(t0);const mx=new Date(t0);mx.setDate(mx.getDate()+60);d.max=iso(mx);
+if(WA)g('wa').hidden=false;
+function slots(){
+ t.innerHTML='';
+ if(!d.value){t.add(new Option('Önce tarih seçin',''));return}
+ const dt=new Date(d.value+'T00:00');
+ const h=H[(dt.getDay()+6)%7];
+ if(!h){t.add(new Option('Bu gün kapalı',''));return}
+ const r=h.split('-'),o=mins(r[0]),c=mins(r[1]);
+ const now=new Date(),nm=now.getHours()*60+now.getMinutes(),same=d.value===iso(now);
+ t.add(new Option('Saat seçin',''));let n=0;
+ for(let m=o;m<=c-30;m+=30){if(same&&m<nm+30)continue;const s=pad(Math.floor(m/60))+':'+pad(m%60);t.add(new Option(s,s));n++}
+ if(!n){t.innerHTML='';t.add(new Option('Bu gün için uygun saat kalmadı',''))}
+}
+d.addEventListener('change',slots);
+g('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>g(id).value.trim(),er=g('er');
+ if(!v('n')||!v('p')||!v('s')||!v('d')||!v('t')){er.textContent='Lütfen ad, telefon, hizmet, tarih ve saat alanlarını doldurun.';er.hidden=false;return}
+ er.hidden=true;
+ const ds=new Date(d.value+'T00:00').toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'});
+ const msg='Merhaba, '+SALON+' için randevu talebi:\n• Hizmet: '+v('s')+'\n• Tarih: '+ds+', saat '+v('t')+'\n• Ad soyad: '+v('n')+'\n• Telefon: '+v('p')+(v('o')?'\n• Not: '+v('o'):'');
+ g('m').value=msg;
+ if(WA)g('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+ g('res').hidden=false;g('res').scrollIntoView({behavior:'smooth',block:'center'});
+});
+g('cp').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(g('m').value);g('cp').textContent='Kopyalandı ✓'}
+ catch(e){g('m').select();g('cp').textContent='Metni seçip kopyalayın'}
+});
+</script>
+</body>
+</html>
