@@ -3,104 +3,212 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Balım Bayan Kuaförü · Randevu</title>
-<meta name="description" content="Balım Bayan Kuaförü · Bayan Kuaförü · Batıkent, Yenimahalle. Online randevu talebi.">
+<title>Balım Bayan Kuaförü | Batıkent, Yenimahalle · Saç, Boya, Manikür ve Online Randevu</title>
+<meta name="description" content="Balım Bayan Kuaförü, Batıkent Yenimahalle Ankara'da saç kesimi, boya, ombre ve balyaj, fön, manikür ve tırnak bakımı sunar. Online randevu talebi bırakın, WhatsApp ile iletişime geçin.">
+<meta name="theme-color" content="#fbf7f0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Balım Bayan Kuaförü · Batıkent, Yenimahalle">
+<meta property="og:description" content="Saç, boya, ombre, fön ve manikür. Online randevu talebi bırakın.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✨%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@400;500;600&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HairSalon","name":"Balım Bayan Kuaförü","telephone":"+903122512973","address":{"@type":"PostalAddress","streetAddress":"Uğur Mumcu Mah. 1617. Cad. Andaç Çarşısı, Batıkent Blv. No:25","addressLocality":"Yenimahalle","addressRegion":"Ankara","addressCountry":"TR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"07:00","closes":"21:00"}]}
+</script>
 <style>
-:root{--bg:#fffaf0;--sf:#ffffff;--ink:#2e2412;--mut:#827a6b;--ln:#e2dcd1;--ac:#c98a12;--on:#1a1614;--r:22px;--hf:'DM Serif Display',Georgia,'Times New Roman',serif;--hw:400;--bf:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141312;--sf:#1e1d1b;--ink:#f3efe8;--mut:#b0aaa0;--ln:#34312d;--ac:#d9ad59;--on:#1a1614}}
-:root[data-theme="dark"]{--bg:#141312;--sf:#1e1d1b;--ink:#f3efe8;--mut:#b0aaa0;--ln:#34312d;--ac:#d9ad59;--on:#1a1614}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+:root{--bg:#fbf7f0;--cr:#f4ead9;--sf:#fffdf9;--ink:#2b2218;--mut:#6f6455;--ln:#e6dac5;--ch:#ead9b8;--bg2:#d8c3a0;--ac:#c4a05a;--gt:#8a6a22;--on:#2b2218;--r:14px;--hf:'Cormorant Garamond',Georgia,'Times New Roman',serif;--bf:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17130f;--cr:#211b14;--sf:#1e1913;--ink:#f3ead9;--mut:#b9ad9a;--ln:#3a3226;--ch:#3a3022;--bg2:#5a4a30;--ac:#d4b06a;--gt:#d4b06a;--on:#1a1410}}
 *,*::before,*::after{box-sizing:inherit}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--bf)}
-.w{max-width:960px;margin:0 auto;padding:0 20px}
-.demo{background:var(--ink);color:var(--bg);font-size:12px;text-align:center;padding:6px 12px}
-.top{background:var(--sf);border-bottom:1px solid var(--ln)}
-.top .w{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
-.brand{font-family:var(--hf);font-weight:var(--hw);font-size:20px;color:var(--ink);text-decoration:none}
-.btn{display:inline-block;background:var(--ac);color:var(--on);border:1.5px solid var(--ac);border-radius:var(--r);padding:12px 22px;font:600 15px var(--bf);text-decoration:none;cursor:pointer;text-align:center}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ln)}
-.btn.sm{padding:8px 16px;font-size:14px}
-.hero{padding:64px 0 56px;background:linear-gradient(180deg,color-mix(in srgb,var(--ac) 13%,var(--bg)),var(--bg))}
-.eyebrow{color:var(--ac);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin:0 0 12px}
-h1{font-family:var(--hf);font-weight:var(--hw);font-size:clamp(34px,7vw,58px);line-height:1.08;margin:0 0 16px;max-width:15em}
-.lead{font-size:18px;color:var(--mut);max-width:560px;margin:0 0 26px}
+html{scroll-padding-top:76px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--bf);overflow-wrap:break-word}
+img{max-width:100%}
+a{color:var(--gt)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--hf);font-weight:600;line-height:1.12;margin:0}
+h1{font-size:clamp(40px,8vw,70px);margin-bottom:18px}
+h2{font-size:clamp(30px,5vw,42px);margin-bottom:10px}
+h3{font-size:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ac);color:var(--on);border:1.5px solid var(--ac);border-radius:999px;padding:12px 26px;font:600 15px/1.2 var(--bf);text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{filter:brightness(1.05)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--bg2)}
+.btn.wa{background:#1f7a4d;border-color:#1f7a4d;color:#fff}
+.btn.sm{padding:9px 20px;font-size:14px}
+:focus-visible{outline:2px solid var(--gt);outline-offset:3px}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{font:600 24px var(--hf);color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;align-items:center;gap:22px}
+nav a:not(.btn){color:var(--ink);text-decoration:none;font-size:15px}
+nav a:not(.btn):hover{color:var(--gt)}
+#mb{display:none;background:none;border:1px solid var(--bg2);border-radius:10px;width:44px;height:44px;color:var(--ink);cursor:pointer;font-size:20px}
+.hero{padding:84px 0 72px;background:radial-gradient(ellipse at 80% 0%,var(--ch),transparent 60%),linear-gradient(180deg,var(--cr),var(--bg))}
+.sub{color:var(--gt);font-weight:500;font-size:15px;margin:0 0 14px}
+.lead{font-size:18px;color:var(--mut);max-width:34em;margin:0 0 28px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.rate{margin:22px 0 0;color:var(--mut);font-size:14px}
-.v2 .w{text-align:center}.v2 h1,.v2 .lead{margin-left:auto;margin-right:auto}.v2 .cta{justify-content:center}
-section{padding:52px 0}
-h2{font-family:var(--hf);font-weight:var(--hw);font-size:clamp(26px,4.5vw,36px);margin:0 0 20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
-.card{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:20px}
-.card span{color:var(--ac);font-size:20px}.card h3{margin:6px 0 0;font-size:17px}
-.mut{color:var(--mut)}
-.bk{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:24px;margin-top:18px}
-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.meta{margin:26px 0 0;color:var(--mut);font-size:14px}
+section{padding:68px 0}
+.alt{background:var(--cr)}
+.intro{color:var(--mut);max-width:38em;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:10px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.price{font-size:13px;color:var(--gt);font-weight:500;margin-top:auto!important}
+.card .btn{align-self:flex-start;margin-top:4px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ph{aspect-ratio:4/5;border-radius:var(--r);border:1px dashed var(--bg2);background:linear-gradient(160deg,var(--ch),var(--cr));display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;color:var(--mut);font-size:14px;overflow:hidden}
+.ph b{font:600 20px var(--hf);color:var(--ink)}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.bk{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:26px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500;min-width:0}
 .full{grid-column:1/-1}
-input,select,textarea{font:16px var(--bf);padding:11px 12px;border:1px solid var(--ln);border-radius:calc(var(--r)/2);background:var(--bg);color:var(--ink);width:100%}
-:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
-.err{color:#e05a47;margin:0;font-size:14px}
-#res{margin-top:20px;border-top:1px dashed var(--ln);padding-top:18px}
-#res h3{margin:0 0 10px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:32px}
-.hrs{list-style:none;padding:0;margin:0}.hrs li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--ln)}
+input,select,textarea{font:16px var(--bf);padding:12px;border:1px solid var(--bg2);border-radius:10px;background:var(--bg);color:var(--ink);width:100%;min-width:0}
+input[aria-invalid=true],select[aria-invalid=true]{border-color:#c0392b}
+.err{color:#b23a2b;margin:0;font-size:14px}
+@media (prefers-color-scheme:dark){.err{color:#f08a7a}}
+.note{font-size:13px;color:var(--mut);margin:0}
+#res{margin-top:22px;border-top:1px dashed var(--bg2);padding-top:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hrs{list-style:none;padding:0;margin:0}.hrs li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--ln)}
+.hrs li.today{font-weight:600;color:var(--gt)}
+.ct p{margin:0 0 12px}
+.soc{display:flex;gap:10px;flex-wrap:wrap}
+.soc a{border:1px solid var(--bg2);border-radius:999px;padding:6px 16px;font-size:14px;text-decoration:none;color:var(--ink)}
 footer{padding:28px 0;color:var(--mut);font-size:13px;border-top:1px solid var(--ln)}
-@media(max-width:640px){form,.two{grid-template-columns:1fr}.hero{padding:44px 0 40px}}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-size:14px;max-width:calc(100% - 32px);z-index:30}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:15;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+@media(max-width:760px){
+ #mb{display:block}
+ nav{display:none;position:absolute;left:0;right:0;top:64px;background:var(--bg);border-bottom:1px solid var(--ln);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 18px}
+ nav.open{display:flex}
+ nav a:not(.btn){padding:13px 0;border-bottom:1px solid var(--ln)}
+ nav .btn{margin-top:14px}
+ form,.two{grid-template-columns:1fr}
+ .two{gap:28px}
+ .gal{grid-template-columns:1fr 1fr}
+ .hero{padding:56px 0 48px}section{padding:52px 0}
+ .cta .btn{flex:1 1 100%}
+}
 </style>
 </head>
 <body>
-<div class="demo">Taslak tanıtım sayfası · İşletmenin resmi sitesi değildir</div>
-<header class="top"><div class="w"><a class="brand" href="#top">Balım Bayan Kuaförü</a><a class="btn sm" href="#randevu">Randevu al</a></div></header>
-<main>
-<section class="hero v2" id="top"><div class="w">
-<p class="eyebrow">Bayan Kuaförü · Batıkent, Yenimahalle</p>
-<h1>Saçınıza tatlı bir değişiklik</h1>
-<p class="lead">Batıkent Bulvarı’ndaki Andaç Çarşısı’nda boya, kesim ve bakım. Salı hariç her gün 07.00–21.00 arası açığız.</p>
-<div class="cta"><a class="btn" href="#randevu">Randevu al</a><a class="btn ghost" href="tel:+903122512973">Ara: +90 312 251 29 73</a></div>
-<p class="rate">★ 4,2 · 56 Google yorumu</p>
+<header class="top"><div class="w">
+<a class="brand" href="#top">Balım Bayan Kuaförü</a>
+<button id="mb" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav">☰</button>
+<nav id="nav" aria-label="Ana menü">
+<a href="#hizmetler">Hizmetler</a><a href="#galeri">Galeri</a><a href="#randevu">Randevu</a><a href="#iletisim">İletişim</a>
+<a class="btn sm" href="#randevu">Randevu al</a>
+</nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="w">
+<p class="sub">Batıkent, Yenimahalle · Ankara</p>
+<h1>Saçınıza özenli bir dokunuş</h1>
+<p class="lead">Saç kesimi, boya, ombre, fön ve manikür. Batıkent Bulvarı’ndaki Andaç Çarşısı’nda, size ayrılmış zamanla.</p>
+<div class="cta"><a class="btn" href="#randevu">Randevu al</a><a class="btn wa wa-link" href="#" data-msg="Merhaba, randevu hakkında bilgi almak istiyorum.">WhatsApp ile yazın</a><a class="btn ghost" href="#hizmetler">Hizmetleri inceleyin</a></div>
+<p class="meta">Salı hariç her gün 07.00–21.00 · ★ 4,2 · 56 Google yorumu</p>
 </div></section>
-<section id="hizmetler"><div class="w"><h2>Hizmetler</h2><div class="grid"><div class="card"><span>✦</span><h3>Saç boyama &amp; ombre</h3></div><div class="card"><span>✦</span><h3>Saç kesimi</h3></div><div class="card"><span>✦</span><h3>Fön &amp; şekillendirme</h3></div><div class="card"><span>✦</span><h3>Manikür &amp; tırnak</h3></div></div><p class="mut">Güncel fiyatlar için salonla iletişime geçebilir veya randevu notuna yazabilirsiniz.</p></div></section>
-<section id="randevu"><div class="w"><h2>Randevu al</h2><p class="mut">Formu doldurun; hazır talep metnini kopyalayıp salona iletin ya da doğrudan arayın. Randevu, salon onayladığında kesinleşir.</p>
+
+<section id="hizmetler"><div class="w">
+<h2>Hizmetler</h2>
+<p class="intro">Saçınıza ve tırnaklarınıza yönelik bakım ve uygulamalar. Size uygun seçenek için randevu notuna yazabilirsiniz.</p>
+<div class="grid">
+<article class="card"><h3>Saç kesimi</h3><p>Saç tipinize ve yüz hatlarınıza uygun, bakımı kolay kesimler.</p><p class="price">Fiyat bilgisi için iletişime geçiniz</p><a class="btn ghost sm pick" href="#randevu" data-s="Saç kesimi">Bu hizmet için randevu</a></article>
+<article class="card"><h3>Saç boyama</h3><p>Dip boyası, ton değişimi ve renk yenileme uygulamaları.</p><p class="price">Fiyat bilgisi için iletişime geçiniz</p><a class="btn ghost sm pick" href="#randevu" data-s="Saç boyama">Bu hizmet için randevu</a></article>
+<article class="card"><h3>Ombre ve balyaj</h3><p>Doğal geçişli, ışıltılı renk uygulamaları.</p><p class="price">Fiyat bilgisi için iletişime geçiniz</p><a class="btn ghost sm pick" href="#randevu" data-s="Ombre ve balyaj">Bu hizmet için randevu</a></article>
+<article class="card"><h3>Fön ve saç şekillendirme</h3><p>Günlük kullanım ya da özel günler için fön, dalga ve topuz.</p><p class="price">Fiyat bilgisi için iletişime geçiniz</p><a class="btn ghost sm pick" href="#randevu" data-s="Fön ve saç şekillendirme">Bu hizmet için randevu</a></article>
+<article class="card"><h3>Manikür</h3><p>Tırnak şekillendirme ve el bakımı ile temiz, düzenli bir görünüm.</p><p class="price">Fiyat bilgisi için iletişime geçiniz</p><a class="btn ghost sm pick" href="#randevu" data-s="Manikür">Bu hizmet için randevu</a></article>
+<article class="card"><h3>Tırnak bakımı</h3><p>Tırnak ve çevre derisi bakımı, tırnaklarınızı güçlü ve sağlıklı tutmaya yönelik uygulamalar.</p><p class="price">Fiyat bilgisi için iletişime geçiniz</p><a class="btn ghost sm pick" href="#randevu" data-s="Tırnak bakımı">Bu hizmet için randevu</a></article>
+</div></div></section>
+
+<section id="galeri" class="alt"><div class="w">
+<h2>Galeri</h2>
+<p class="intro">Salon ve çalışma fotoğrafları yakında burada olacak.</p>
+<!-- Gerçek fotoğraf eklemek için: bir .ph kutusunun içindeki metni silip <img src="/img/dosya.jpg" alt="Açıklama" loading="lazy" width="800" height="1000"> yazın. -->
+<div class="gal">
+<div class="ph"><b>Saç modelleri</b>Fotoğraf eklenecek</div>
+<div class="ph"><b>Saç modelleri</b>Fotoğraf eklenecek</div>
+<div class="ph"><b>Boya uygulamaları</b>Fotoğraf eklenecek</div>
+<div class="ph"><b>Ombre</b>Fotoğraf eklenecek</div>
+<div class="ph"><b>Salon</b>Fotoğraf eklenecek</div>
+<div class="ph"><b>Salon</b>Fotoğraf eklenecek</div>
+</div></div></section>
+
+<section id="randevu"><div class="w">
+<h2>Randevu talebi</h2>
+<p class="intro">Formu doldurun, talebiniz WhatsApp mesajı olarak hazırlansın. Bu bir talep formudur: randevunuz, salon onayladıktan sonra kesinleşir.</p>
 <div class="bk">
 <form id="f" novalidate>
-<label>Ad soyad<input id="n" autocomplete="name"></label>
-<label>Telefon<input id="p" type="tel" autocomplete="tel" inputmode="tel"></label>
-<label>Hizmet<select id="s"><option value="">Seçin</option><option>Saç boyama &amp; ombre</option><option>Saç kesimi</option><option>Fön &amp; şekillendirme</option><option>Manikür &amp; tırnak</option></select></label>
-<label>Tarih<input id="d" type="date"></label>
-<label>Saat<select id="t"><option value="">Önce tarih seçin</option></select></label>
-<label>Notunuz (isteğe bağlı)<input id="o"></label>
+<label>Ad soyad *<input id="n" autocomplete="name" required></label>
+<label>Telefon numarası *<input id="p" type="tel" autocomplete="tel" inputmode="tel" placeholder="05xx xxx xx xx" required></label>
+<label>Alınacak hizmet *<select id="s" required><option value="">Seçin</option><option>Saç kesimi</option><option>Saç boyama</option><option>Ombre ve balyaj</option><option>Fön ve saç şekillendirme</option><option>Manikür</option><option>Tırnak bakımı</option></select></label>
+<label>Tercih edilen tarih *<input id="d" type="date" required></label>
+<label>Tercih edilen saat *<select id="t" required><option value="">Önce tarih seçin</option></select></label>
+<label>Ek not<input id="o" maxlength="300" placeholder="İsteğe bağlı"></label>
 <p class="err full" id="er" role="alert" hidden></p>
 <button class="btn full" type="submit">Randevu talebini hazırla</button>
 </form>
-<div id="res" hidden><h3>Talebiniz hazır ✓</h3>
-<label>Mesaj<textarea id="m" rows="6" readonly></textarea></label>
-<div class="cta" style="margin-top:14px"><a class="btn" id="wa" target="_blank" rel="noopener" hidden>WhatsApp ile gönder</a><a class="btn ghost" href="tel:+903122512973">Ara</a><button class="btn ghost" id="cp" type="button">Metni kopyala</button></div>
-<p class="mut" style="margin-bottom:0">Randevunuz, salon onayladığında kesinleşir.</p></div>
+<div id="res" hidden>
+<h3>Talebiniz hazır</h3>
+<p class="note" style="margin:6px 0 12px">Bu mesaj salona iletildiğinde talebiniz alınmış olur. Randevu, salon onayladığında kesinleşir.</p>
+<label>Mesaj<textarea id="m" rows="7" readonly></textarea></label>
+<div class="cta" style="margin-top:14px"><a class="btn wa wa-link" id="wa" href="#" target="_blank" rel="noopener">WhatsApp ile gönder</a><a class="btn ghost" href="tel:+903122512973">Ara</a><button class="btn ghost" id="cp" type="button">Metni kopyala</button></div>
+</div>
 </div></div></section>
-<section id="ulasim"><div class="w two">
-<div><h2>Çalışma saatleri</h2><ul class="hrs"><li><span>Pazartesi</span><b>07:00 – 21:00</b></li><li><span>Salı</span><b>Kapalı</b></li><li><span>Çarşamba</span><b>07:00 – 21:00</b></li><li><span>Perşembe</span><b>07:00 – 21:00</b></li><li><span>Cuma</span><b>07:00 – 21:00</b></li><li><span>Cumartesi</span><b>07:00 – 21:00</b></li><li><span>Pazar</span><b>07:00 – 21:00</b></li></ul></div>
-<div><h2>Adres</h2><p>Uğur Mumcu Mah. 1617. Cad. Andaç Çarşısı, Batıkent Blv. No:25, Yenimahalle/Ankara</p><p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=39.95766,32.7341907&query_place_id=ChIJbcXVub5J0xQRl4mkkWVyGzo" target="_blank" rel="noopener">Yol tarifi al</a></p><p><a href="tel:+903122512973" style="color:var(--ink)">+90 312 251 29 73</a></p></div>
-</div></section>
+
+<section id="iletisim" class="alt"><div class="w two">
+<div><h2>Çalışma saatleri</h2>
+<ul class="hrs" id="hrs">
+<li><span>Pazartesi</span><b>07:00 – 21:00</b></li><li><span>Salı</span><b>Kapalı</b></li><li><span>Çarşamba</span><b>07:00 – 21:00</b></li><li><span>Perşembe</span><b>07:00 – 21:00</b></li><li><span>Cuma</span><b>07:00 – 21:00</b></li><li><span>Cumartesi</span><b>07:00 – 21:00</b></li><li><span>Pazar</span><b>07:00 – 21:00</b></li>
+</ul>
+<p class="note" style="margin-top:10px">Saatler değişebilir; gitmeden önce arayarak teyit etmeniz önerilir.</p></div>
+<div class="ct"><h2>İletişim</h2>
+<p>Uğur Mumcu Mah. 1617. Cad. Andaç Çarşısı, Batıkent Blv. No:25, Yenimahalle/Ankara</p>
+<p>Telefon: <a href="tel:+903122512973">+90 312 251 29 73</a></p>
+<div class="cta"><a class="btn wa wa-link" href="#" data-msg="Merhaba, bilgi almak istiyorum.">WhatsApp</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=39.95766,32.7341907&query_place_id=ChIJbcXVub5J0xQRl4mkkWVyGzo" target="_blank" rel="noopener">Google Maps’te aç</a></div>
+<div class="soc" id="soc" style="margin-top:18px"><a href="#" data-k="instagram" hidden>Instagram</a><a href="#" data-k="facebook" hidden>Facebook</a><a href="#" data-k="tiktok" hidden>TikTok</a></div>
+</div></div></section>
 </main>
-<footer><div class="w">© Balım Bayan Kuaförü · Bilgiler herkese açık Google işletme kaydından alınmıştır. Bu sayfa tanıtım amaçlı hazırlanmış bir taslaktır.</div></footer>
+<a class="btn wa fab wa-link" href="#" data-msg="Merhaba, bilgi almak istiyorum.">WhatsApp</a>
+<footer><div class="w">© <span id="yr">2026</span> Balım Bayan Kuaförü · Batıkent, Yenimahalle/Ankara</div></footer>
+<div id="toast" role="status" hidden></div>
 <script>
-const H=["07:00-21:00", null, "07:00-21:00", "07:00-21:00", "07:00-21:00", "07:00-21:00", "07:00-21:00"],WA=null,SALON="Balım Bayan Kuaförü";
+/* ===== DÜZENLENECEK ALANLAR =====
+   wa: ülke kodlu, + ve boşluksuz WhatsApp numarası. Örnek: "905xxxxxxxxx"
+   social: tam bağlantı yazın (https://...). Boş bırakılan hesap görünmez. */
+const CFG={wa:"",social:{instagram:"",facebook:"",tiktok:""}};
+const H=["07:00-21:00",null,"07:00-21:00","07:00-21:00","07:00-21:00","07:00-21:00","07:00-21:00"],SALON="Balım Bayan Kuaförü";
 const g=id=>document.getElementById(id);
-const d=g('d'),t=g('t');
 const pad=n=>String(n).padStart(2,'0');
 const iso=x=>x.getFullYear()+'-'+pad(x.getMonth()+1)+'-'+pad(x.getDate());
 const mins=s=>{const p=s.split(':');return parseInt(p[0],10)*60+parseInt(p[1],10)};
+const wa=CFG.wa.replace(/\D/g,'');
+function toast(m){const t=g('toast');t.textContent=m;t.hidden=false;clearTimeout(toast.k);toast.k=setTimeout(()=>t.hidden=true,4500)}
+function waHref(txt){return 'https://wa.me/'+wa+(txt?'?text='+encodeURIComponent(txt):'')}
+document.querySelectorAll('.wa-link').forEach(a=>{
+ if(a.id==='wa')return;
+ if(wa){a.href=waHref(a.dataset.msg);a.target='_blank';a.rel='noopener'}
+ else a.addEventListener('click',e=>{e.preventDefault();toast('WhatsApp numarası henüz eklenmedi. Lütfen +90 312 251 29 73 numarasını arayın.')});
+});
+document.querySelectorAll('#soc a').forEach(a=>{const u=CFG.social[a.dataset.k];if(u){a.href=u;a.target='_blank';a.rel='noopener';a.hidden=false}});
+g('yr').textContent=new Date().getFullYear();
+const mb=g('mb'),nav=g('nav');
+function menu(o){nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'✕':'☰';mb.setAttribute('aria-label',o?'Menüyü kapat':'Menüyü aç')}
+mb.addEventListener('click',()=>menu(!nav.classList.contains('open')));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+const hl=g('hrs').children[(new Date().getDay()+6)%7];if(hl)hl.classList.add('today');
+document.querySelectorAll('.pick').forEach(a=>a.addEventListener('click',()=>{g('s').value=a.dataset.s}));
+const d=g('d'),t=g('t');
 const t0=new Date();d.min=iso(t0);const mx=new Date(t0);mx.setDate(mx.getDate()+60);d.max=iso(mx);
-if(WA)g('wa').hidden=false;
 function slots(){
  t.innerHTML='';
  if(!d.value){t.add(new Option('Önce tarih seçin',''));return}
  const dt=new Date(d.value+'T00:00');
  const h=H[(dt.getDay()+6)%7];
- if(!h){t.add(new Option('Bu gün kapalı',''));return}
+ if(!h){t.add(new Option('Bu gün kapalı, başka tarih seçin',''));return}
  const r=h.split('-'),o=mins(r[0]),c=mins(r[1]);
  const now=new Date(),nm=now.getHours()*60+now.getMinutes(),same=d.value===iso(now);
  t.add(new Option('Saat seçin',''));let n=0;
@@ -111,14 +219,27 @@ d.addEventListener('change',slots);
 g('f').addEventListener('submit',e=>{
  e.preventDefault();
  const v=id=>g(id).value.trim(),er=g('er');
- if(!v('n')||!v('p')||!v('s')||!v('d')||!v('t')){er.textContent='Lütfen ad, telefon, hizmet, tarih ve saat alanlarını doldurun.';er.hidden=false;return}
+ const names={n:'ad soyad',p:'telefon',s:'hizmet',d:'tarih',t:'saat'};
+ const bad=[];
+ Object.keys(names).forEach(k=>{const ok=!!v(k);g(k).setAttribute('aria-invalid',!ok);if(!ok)bad.push(names[k])});
+ let msg='';
+ if(bad.length)msg='Lütfen şu alanları doldurun: '+bad.join(', ')+'.';
+ else{
+  const digits=v('p').replace(/\D/g,'');
+  if(digits.length<10||digits.length>13){g('p').setAttribute('aria-invalid',true);msg='Lütfen geçerli bir telefon numarası girin. Örnek: 0532 000 00 00'}
+  else if(d.value<iso(new Date())){g('d').setAttribute('aria-invalid',true);msg='Geçmiş bir tarih seçilemez.'}
+ }
+ if(msg){er.textContent=msg;er.hidden=false;const f=g('f').querySelector('[aria-invalid=true]');if(f)f.focus();return}
  er.hidden=true;
- const ds=new Date(d.value+'T00:00').toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'});
- const msg='Merhaba, '+SALON+' için randevu talebi:\n• Hizmet: '+v('s')+'\n• Tarih: '+ds+', saat '+v('t')+'\n• Ad soyad: '+v('n')+'\n• Telefon: '+v('p')+(v('o')?'\n• Not: '+v('o'):'');
- g('m').value=msg;
- if(WA)g('wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+ const ds=new Date(d.value+'T00:00').toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+ const text='Merhaba, '+SALON+' için randevu talep ediyorum:\n\n• Ad soyad: '+v('n')+'\n• Telefon: '+v('p')+'\n• Hizmet: '+v('s')+'\n• Tercih edilen tarih: '+ds+'\n• Tercih edilen saat: '+v('t')+(v('o')?'\n• Not: '+v('o'):'')+'\n\nUygunluk durumunu ve onayınızı bekliyorum. Teşekkürler.';
+ g('m').value=text;
+ const w=g('wa');
+ if(wa){w.href=waHref(text);w.target='_blank'}
+ else{w.removeAttribute('target');w.onclick=ev=>{ev.preventDefault();toast('WhatsApp numarası henüz eklenmedi. Metni kopyalayıp salonu arayabilirsiniz.')}}
  g('res').hidden=false;g('res').scrollIntoView({behavior:'smooth',block:'center'});
 });
+['n','p','s','d','t'].forEach(k=>g(k).addEventListener('input',()=>g(k).removeAttribute('aria-invalid')));
 g('cp').addEventListener('click',async()=>{
  try{await navigator.clipboard.writeText(g('m').value);g('cp').textContent='Kopyalandı ✓'}
  catch(e){g('m').select();g('cp').textContent='Metni seçip kopyalayın'}
